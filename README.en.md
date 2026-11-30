@@ -32,8 +32,8 @@ Before putting the device into real use, run repeated, thorough safety and durab
 | Carbon tube ø30 × 555 | 碳管ø30-555 | 1 |  | Wall thickness 3 mm |
 | Lower crossbeam connector (derived), right | 下横梁连接-衍生-右 | 1 | Aluminum alloy 6061 |  |
 | Lower crossbeam connector (derived), left | 下横梁连接-衍生-左 | 1 | Aluminum alloy 6061 |  |
-| SXTL (200 mm stroke) | SXTL(行程200) | 2 |  |  |
-| CLTB10 | CLTB10 | 4 |  | Aluminum side mount CLTAM/RCJ07-D10 |
+| Linear actuator, SXTL model, 200 mm stroke | SXTL(行程200) | 2 |  | SXTL is a common Chinese model code for a compact square-body DC linear actuator (电推杆). The original does not specify voltage, speed or force |
+| Side-mount shaft support bracket for ø10 shaft (MISUMI CLTB10) | CLTB10 | 4 |  | Use the aluminum side-mount version: MISUMI CLTAM10, or RCJ07-D10 from Chinese suppliers |
 | Support carbon tube cable clip | 支撑碳管线卡 | 2 | ABS |  |
 | Support carbon tube cable clip, short | 支撑碳管线卡-短 | 2 | ABS |  |
 | Electronics bay crossbeam cable clip | 电器仓横梁线卡 | 2 | ABS |  |
