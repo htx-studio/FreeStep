@@ -1,3 +1,5 @@
+**简体中文** | [English](README.en.md)
+
 # **FreeStep**
 
 ![FreeStep](Images/FreeStep_open.jpg)
